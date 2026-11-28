@@ -4,7 +4,7 @@ import Image from "next/image";
 import { useEffect, useRef, useState } from "react";
 
 const logoKey = "aagnya_custom_logo";
-const defaultLogo = "/logos/aagnya.svg";
+const defaultLogo = "/logos/IMG-20261128-WA0013.jpg.jpeg";
 
 export function CompanyLogo() {
   const inputRef = useRef(null);
