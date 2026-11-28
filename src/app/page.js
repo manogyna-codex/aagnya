@@ -31,7 +31,7 @@ function Header() {
           <CompanyLogo />
           <a href="#overview" className="min-w-0 leading-tight focus-visible:outline-brand-blue">
             <span className="block font-display text-sm font-extrabold tracking-tight whitespace-nowrap text-brand-navy min-[380px]:text-base sm:text-lg">
-              AAGNYA <span className="text-brand-deepBlue">Q&amp;PRO LLP</span>
+              AAGNYA <span className="text-orange-600">Q&amp;PRO LLP</span>
             </span>
             <span className="mt-0.5 hidden text-xs font-semibold tracking-wide text-brand-muted sm:block">Engineering, Quality &amp; Sourcing</span>
           </a>
